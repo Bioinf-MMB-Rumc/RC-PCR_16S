@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <title> {{sampleName}} 16S RC-PCR Report </title>
+</head>
+<body>
+<center>
+    <img src={{logo}}>
+</center>
+
+    <h4>SILVA Classification RC-PCR</h4>
+    <h4>Pipeline version: {{version}}</h4>
+    <h1>{{sampleName}}</h1>
+    <h3>Date: {{date}}</h3>
+    <h4>Fastp read information: {{fastp_info}}</h4>
+
+    <h2>Classification</h2>
+    <h3>Filtered KMA</h3>
+    {{kma_nr}}
+    
+    <h3>Filtered KMA REFSEQ</h3>
+    {{kma_nr_refseq}}
+
+    <h2>Sankey plot</h2>
+    <img src={{sankey}}>
+
+    <h3>blast</h3>
+    {{blast}}
+
+    <h2>Parameters</h2>
+    {{parameters}}
+
+    <h2>Full Classification</h2>
+    <h3>KMA</h3>
+    {{kma}}
+    
+    <h3>KMA REFSEQ</h3>
+    {{kma_refseq}}
+
+<h8>https://github.com/JordyCoolen/RC-PCR</h8>
+
+</body>
+</html>
